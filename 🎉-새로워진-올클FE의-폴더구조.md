@@ -77,8 +77,7 @@ Monorepo(모노레포)는 "monolithic repository"의 줄임말로, 여러 개의
 #### ⛱️ 로컬 실행
 
 ``` shell
-$ cd apps/allclimb-web
-$ yarn dev
+$ yarn app dev
 ```
 
 
@@ -130,8 +129,7 @@ $ yarn
 #### ⛱️ allclimb-web 실행
 
 ``` shell
-$ cd apps/allclimb-web
-$ yarn dev
+$ cd web dev
 ```
 
 
